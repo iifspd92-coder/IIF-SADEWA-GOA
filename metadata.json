@@ -1,0 +1,5 @@
+{
+  "name": "Generator RPM IIF SADEWA GOA",
+  "description": "An application to generate Detailed Learning Plans (RPM) for all educational levels and subjects, based on user input and powered by the Gemini API.",
+  "requestFramePermissions": []
+}
